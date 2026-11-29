@@ -12,12 +12,11 @@
   <a href="https://github.com/mfuntasir08?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-0D1117?style=for-the-badge&logo=github&logoColor=14B8A6" />
   </a>
-  <!-- Replace the # below with your LinkedIn and Portfolio URLs -->
-  <a href="#">
+  <a href="https://www.linkedin.com/in/muntasirfahim8">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=14B8A6" />
   </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=14B8A6" />
+  <a href="https://www.kaggle.com/muntasirislamfahim">
+    <img src="https://img.shields.io/badge/Kaggle-0D1117?style=for-the-badge&logo=kaggle&logoColor=14B8A6" />
   </a>
 </p>
 
